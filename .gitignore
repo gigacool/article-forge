@@ -1,0 +1,14 @@
+# Article content (keep private, publish separately)
+articles/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Claude Code temp files
+.claude-temp/
